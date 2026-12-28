@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "id": "m-init-01",
+      "date": "2026-12-28",
+      "category": "sentence-structure",
+      "source": "Chẩn đoán đầu vào (N4 → N3)",
+      "itemText": "Mệnh đề bổ nghĩa dài đứng trước danh từ (ví dụ: 昨日友達に勧められて買った本は...)",
+      "myMistake": "Hay dịch từ trái sang phải nên bị lạc, không biết chủ ngữ chính là danh từ nào.",
+      "correctUnderstanding": "Tìm trợ từ chủ đề は / が đứng SAU cụm bổ nghĩa trước để chốt Chủ ngữ (本は), rồi nhìn cuối câu chốt Vị ngữ trước khi dịch phần bổ nghĩa.",
+      "lessonLearned": "Nguyên tắc 1: Gặp câu dài -> đóng ngoặc [mệnh đề bổ nghĩa] trước danh từ, đọc khung S -> V trước!",
+      "resolved": false
+    },
+    {
+      "id": "m-init-02",
+      "date": "2026-12-28",
+      "category": "kanji",
+      "source": "Chẩn đoán đầu vào (N4 → N3)",
+      "itemText": "Hay phải tra từng chữ Kanji đơn lẻ khi đọc đoạn văn",
+      "myMistake": "Học Kanji rời rạc nên vào bài gặp từ ghép 2 chữ (連絡・変更・確認) vẫn không nhận ra ngay.",
+      "correctUnderstanding": "Học Kanji gắn với từ ghép 2 chữ và âm Hán Việt (Liên lạc, Biến canh/thay đổi, Xác nhận) để đoán nghĩa cực nhanh ngay cả khi quên cách đọc.",
+      "lessonLearned": "Đọc hiểu ưu tiên NHẬN MẶT CHỮ + ĐOÁN NGHĨA THEO TỪ GHÉP trước, không dừng lại tra từng chữ ở lần đọc đầu.",
+      "resolved": false
+    }
+  ]
+}

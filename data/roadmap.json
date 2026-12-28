@@ -1,0 +1,103 @@
+{
+  "currentPhaseId": "phase-1",
+  "currentWeek": 1,
+  "phases": [
+    {
+      "id": "phase-1",
+      "code": "GIAI ĐOẠN 1",
+      "title": "Nền tảng Kanji Đọc & Xương sống Câu dài",
+      "weeksRange": "Tuần 1 – Tuần 7",
+      "dateRange": "28/12/2026 – 14/02/2027",
+      "focus": "Xóa mù Kanji đọc hiểu nền + Bẻ gãy cấu trúc câu dài (S–V–Mệnh đề bổ nghĩa) + Liên từ",
+      "summary": "Giai đoạn quan trọng nhất để hết sợ đọc hiểu: học Kanji theo cụm hay xuất hiện trong đề đọc, nắm toàn bộ liên từ chuyển ý và luyện tách khung Chủ ngữ – Vị ngữ trên đoạn ngắn (短文).",
+      "color": "indigo",
+      "weeklyTargets": {
+        "reading": "3–4 bài tách câu dài & đoạn ngắn (短文), dịch chuẩn khung S–V",
+        "kanji": "20–25 Kanji N3 hay gặp trong bài đọc (ghép từ đôi)",
+        "vocab": "45–55 từ vựng đọc hiểu & liên từ",
+        "grammar": "10–12 mẫu ngữ pháp nối câu & mệnh đề",
+        "listening": "20 phút nghe duy trì (cuối tuần)"
+      }
+    },
+    {
+      "id": "phase-2",
+      "code": "GIAI ĐOẠN 2",
+      "title": "Bứt phá Đoạn ngắn (短文) & Trung văn (中文)",
+      "weeksRange": "Tuần 8 – Tuần 15",
+      "dateRange": "15/02/2027 – 11/04/2027",
+      "focus": "Đọc hiểu mạch đoạn văn + Từ chỉ thị (こそあど) + Ý tác giả & Tránh bẫy đáp án",
+      "summary": "Nâng cấp từ hiểu từng câu lên hiểu cả đoạn 2–3 đoạn văn. Thành thạo cách truy vết từ chỉ thị (それ・このこと), nhận diện câu chủ đề và các cụm thể hiện quan điểm tác giả.",
+      "color": "vermilion",
+      "weeklyTargets": {
+        "reading": "3 đoạn ngắn + 2 trung văn (tắt Furigana lần đọc 1)",
+        "kanji": "20–25 Kanji N3 (nâng tổng lên ~320 chữ)",
+        "vocab": "50 từ vựng chủ đề đời sống, công việc, xã hội",
+        "grammar": "10–12 mẫu ngữ pháp biểu thị quan điểm & nguyên nhân",
+        "listening": "25 phút nghe duy trì (đề N3)"
+      }
+    },
+    {
+      "id": "phase-3",
+      "code": "GIAI ĐOẠN 3",
+      "title": "Chinh phục Trường văn (長文) & Bấm giờ chiến thuật",
+      "weeksRange": "Tuần 16 – Tuần 22",
+      "dateRange": "12/04/2027 – 30/05/2027",
+      "focus": "Đọc lướt (Skimming/Scanning) + Tìm thông tin (情報検索) + Quản lý thời gian 70 phút",
+      "summary": "Hoàn tất kiến thức N3 cốt lõi. Chuyển sang luyện tốc độ theo chuẩn phòng thi: Đoạn ngắn 3 phút, Trung văn 7 phút, Trường văn 11 phút, Tìm thông tin 4 phút.",
+      "color": "matcha",
+      "weeklyTargets": {
+        "reading": "2 trung văn + 1 trường văn + 2 bài tìm thông tin (bấm giờ chặt)",
+        "kanji": "15 Kanji mới + ôn toàn bộ Kanji yếu qua SRS",
+        "vocab": "40 từ đồng nghĩa / cách nói paraphrase trong đề đọc",
+        "grammar": "Ôn nhóm ngữ pháp dễ nhầm + bài tập ghép sao (★)",
+        "listening": "30 phút đề nghe N3 (giữ vững 45+/60)"
+      }
+    },
+    {
+      "id": "phase-4",
+      "code": "GIAI ĐOẠN 4",
+      "title": "Thực chiến Đề thi thử & Vá triệt để Sổ lỗi sai",
+      "weeksRange": "Tuần 23 – Tuần 27",
+      "dateRange": "31/05/2027 – 04/07/2027",
+      "focus": "Thi thử Full Test hàng tuần + Chữa sâu từng câu sai + Ổn định tâm lý 120+/180",
+      "summary": "Không nhồi kiến thức mới tràn lan. Tập trung giải 5–6 bộ đề chuẩn JLPT N3 bấm giờ thật, phân tích nguyên nhân sai Đọc hiểu và quét sạch toàn bộ mục yếu trong Sổ lỗi sai.",
+      "color": "amber",
+      "weeklyTargets": {
+        "reading": "1–2 đề Đọc hiểu full bấm giờ + chữa kỹ từng bẫy",
+        "kanji": "Quét toàn bộ Kanji đánh dấu yếu (SRS level <= 2)",
+        "vocab": "Ôn cụm từ hay nhầm trong đề thi thật",
+        "grammar": "Chữa lỗi sai thực tế từ đề thi thử",
+        "listening": "1 đề nghe full chuẩn giờ thi"
+      }
+    }
+  ],
+  "weeks": [
+    { "week": 1, "phaseId": "phase-1", "startDate": "2026-12-28", "endDate": "2027-01-03", "theme": "Khởi động: Khung câu S–V & Liên từ cốt lõi", "readingFocus": "Tách mệnh đề bổ nghĩa + Đọc hiểu thông báo ngắn", "kanjiTarget": "15 chữ (Liên lạc, Dự định, Thay đổi...)", "vocabTarget": "35 từ + 8 liên từ cốt lõi", "grammarTarget": "10 mẫu nối câu & bổ nghĩa", "status": "current", "notes": "Tuần đầu ưu tiên làm quen phương pháp phân tích câu dài không cần tra từ liên tục." },
+    { "week": 2, "phaseId": "phase-1", "startDate": "2027-01-04", "endDate": "2027-01-10", "theme": "Mệnh đề bổ nghĩa dài & Câu bị động / sai khiến", "readingFocus": "3 bài đoạn ngắn chủ đề công việc & sinh hoạt", "kanjiTarget": "20 chữ (Hành động & Trạng thái)", "vocabTarget": "45 từ + Động từ ghép N3", "grammarTarget": "10 mẫu nguyên nhân – kết quả", "status": "upcoming", "notes": "" },
+    { "week": 3, "phaseId": "phase-1", "startDate": "2027-01-11", "endDate": "2027-01-17", "theme": "Liên từ nghịch tiếp (しかし・ところが・のに) trong bài đọc", "readingFocus": "3 bài đoạn ngắn nhận diện bước ngoặt đoạn văn", "kanjiTarget": "20 chữ (Thời gian & Số lượng)", "vocabTarget": "45 từ + Phó từ hay gặp", "grammarTarget": "10 mẫu tương phản & nhượng bộ", "status": "upcoming", "notes": "" },
+    { "week": 4, "phaseId": "phase-1", "startDate": "2027-01-18", "endDate": "2027-01-24", "theme": "Cách đọc Email, Thông báo & Thư mời công sở", "readingFocus": "4 bài đọc ngắn dạng Email/Notice + Mini-check tháng 1", "kanjiTarget": "20 chữ (Công sở & Dịch vụ)", "vocabTarget": "45 từ kính ngữ cơ bản trong văn bản", "grammarTarget": "10 mẫu yêu cầu & quy định", "status": "upcoming", "notes": "" },
+    { "week": 5, "phaseId": "phase-1", "startDate": "2027-01-25", "endDate": "2027-01-31", "theme": "Từ chỉ thị (これ・それ・あれ・このような)", "readingFocus": "3 bài đoạn ngắn luyện truy vết chủ thể ẩn", "kanjiTarget": "20 chữ (Giao thông & Đời sống)", "vocabTarget": "45 từ chủ đề sinh hoạt Nhật Bản", "grammarTarget": "10 mẫu thời điểm (うちに・とたんに...)", "status": "upcoming", "notes": "" },
+    { "week": 6, "phaseId": "phase-1", "startDate": "2027-02-01", "endDate": "2027-02-07", "theme": "Cấu trúc giải thích lý do & ví dụ (つまり・たとえば)", "readingFocus": "3 bài đoạn ngắn + 1 bài trung văn khởi động", "kanjiTarget": "20 chữ (Học tập & Tư duy)", "vocabTarget": "45 từ chủ đề giáo dục & thói quen", "grammarTarget": "10 mẫu điều kiện & giả định", "status": "upcoming", "notes": "" },
+    { "week": 7, "phaseId": "phase-1", "startDate": "2027-02-08", "endDate": "2027-02-14", "theme": "Tổng kết Giai đoạn 1 & Kiểm tra năng lực đọc câu dài", "readingFocus": "Mini-test Đọc hiểu GĐ1 (6 đoạn ngắn, tắt Furigana)", "kanjiTarget": "Ôn tập 135 chữ GĐ1 (lọc chữ yếu)", "vocabTarget": "Ôn tập 260 từ GĐ1 + Liên từ", "grammarTarget": "Ôn tổng hợp 60 mẫu GĐ1", "status": "upcoming", "notes": "Mục tiêu cuối GĐ1: đọc đoạn ngắn 150 chữ hiểu 80% không rối khung S–V." },
+    { "week": 8, "phaseId": "phase-2", "startDate": "2027-02-15", "endDate": "2027-02-21", "theme": "Bắt đầu Trung văn: Kỹ thuật tóm tắt từng đoạn", "readingFocus": "2 đoạn ngắn + 2 trung văn (chủ đề sức khỏe)", "kanjiTarget": "22 chữ (Cơ thể & Sức khỏe)", "vocabTarget": "50 từ chủ đề sức khỏe & tâm lý", "grammarTarget": "10 mẫu xu hướng & mức độ", "status": "upcoming", "notes": "" },
+    { "week": 9, "phaseId": "phase-2", "startDate": "2027-02-22", "endDate": "2027-02-28", "theme": "Đọc hiểu quan điểm tác giả (～ではないだろうか)", "readingFocus": "2 đoạn ngắn + 2 trung văn (chủ đề văn hóa)", "kanjiTarget": "22 chữ (Xã hội & Giao tiếp)", "vocabTarget": "50 từ thể hiện cảm xúc & đánh giá", "grammarTarget": "10 mẫu phán đoán & khẳng định", "status": "upcoming", "notes": "" },
+    { "week": 10, "phaseId": "phase-2", "startDate": "2027-03-01", "endDate": "2027-03-07", "theme": "Nhận diện câu gạch chân (下線部) trong Trung văn", "readingFocus": "2 đoạn ngắn + 2 trung văn (câu hỏi giải thích câu gạch chân)", "kanjiTarget": "22 chữ (Kinh tế & Mua sắm)", "vocabTarget": "50 từ tiêu dùng & đời sống", "grammarTarget": "10 mẫu mục đích & phương tiện", "status": "upcoming", "notes": "" },
+    { "week": 11, "phaseId": "phase-2", "startDate": "2027-03-08", "endDate": "2027-03-14", "theme": "Paraphrase — Cách nói khác nhau giữa bài đọc và đáp án", "readingFocus": "3 đoạn ngắn + 2 trung văn tập đối chiếu đồng nghĩa", "kanjiTarget": "22 chữ (Tự nhiên & Môi trường)", "vocabTarget": "50 cặp từ đồng nghĩa / trái nghĩa", "grammarTarget": "10 mẫu so sánh & đối chiếu", "status": "upcoming", "notes": "" },
+    { "week": 12, "phaseId": "phase-2", "startDate": "2027-03-15", "endDate": "2027-03-21", "theme": "Phát hiện bẫy đáp án: Quá cực đoan & Sai chủ ngữ", "readingFocus": "2 đoạn ngắn + 2 trung văn phân tích 4 lựa chọn", "kanjiTarget": "22 chữ (Công nghệ & Thông tin)", "vocabTarget": "50 từ về truyền thông & internet", "grammarTarget": "10 mẫu giới hạn & ngoại trừ", "status": "upcoming", "notes": "" },
+    { "week": 13, "phaseId": "phase-2", "startDate": "2027-03-22", "endDate": "2027-03-28", "theme": "Trung văn dạng Kể chuyện & Bài học rút ra", "readingFocus": "2 đoạn ngắn + 2 trung văn dạng tiểu luận nhẹ", "kanjiTarget": "22 chữ (Cảm xúc & Quan hệ)", "vocabTarget": "50 từ mô tả tâm trạng & hành vi", "grammarTarget": "10 mẫu phủ định một phần", "status": "upcoming", "notes": "" },
+    { "week": 14, "phaseId": "phase-2", "startDate": "2027-03-29", "endDate": "2027-04-04", "theme": "Ngữ pháp đục lỗ đoạn văn (文章の文法)", "readingFocus": "3 bài đục lỗ đoạn văn + 2 trung văn", "kanjiTarget": "22 chữ (Công việc & Tổ chức)", "vocabTarget": "50 từ ngữ văn viết trang trọng", "grammarTarget": "Ôn nhóm ngữ pháp nối mạch văn", "status": "upcoming", "notes": "" },
+    { "week": 15, "phaseId": "phase-2", "startDate": "2027-04-05", "endDate": "2027-04-11", "theme": "Đánh giá giữa kỳ (Mid-term Mock Test N3)", "readingFocus": "Mini-test N3 giữa kỳ + Chấm điểm & điều chỉnh lộ trình", "kanjiTarget": "Ôn tổng 290+ chữ Kanji", "vocabTarget": "Ôn tổng 600+ từ vựng", "grammarTarget": "Ôn tổng 110 mẫu ngữ pháp", "status": "upcoming", "notes": "Mục tiêu giữa kỳ: đạt mốc 85–95/180, đọc hiểu đạt ít nhất 25–30/60." },
+    { "week": 16, "phaseId": "phase-3", "startDate": "2027-04-12", "endDate": "2027-04-18", "theme": "Làm quen Trường văn (長文) & Chiến thuật đọc câu hỏi trước", "readingFocus": "1 trường văn + 2 trung văn (tách ý theo đoạn)", "kanjiTarget": "18 chữ N3 mở rộng", "vocabTarget": "45 từ đọc hiểu nâng cao", "grammarTarget": "10 mẫu ngữ pháp văn viết", "status": "upcoming", "notes": "" },
+    { "week": 17, "phaseId": "phase-3", "startDate": "2027-04-19", "endDate": "2027-04-25", "theme": "Chuyên đề Tìm thông tin (情報検索) — Ăn điểm tuyệt đối", "readingFocus": "4 bài tìm thông tin (bấm giờ 4 phút/bài) + 1 trường văn", "kanjiTarget": "18 chữ (Biển báo, Bảng biểu, Chi phí)", "vocabTarget": "45 từ về điều kiện, đăng ký, lệ phí", "grammarTarget": "Các mẫu lưu ý & điều kiện miễn giảm", "status": "upcoming", "notes": "" },
+    { "week": 18, "phaseId": "phase-3", "startDate": "2027-04-26", "endDate": "2027-05-02", "theme": "Tăng tốc độ đọc Trung văn (mục tiêu 7 phút/bài)", "readingFocus": "3 trung văn bấm giờ + 1 trường văn", "kanjiTarget": "18 chữ (Khoa học & Đời sống)", "vocabTarget": "45 từ ghép Hán tự hay gặp", "grammarTarget": "Bài tập ghép câu dấu sao (★)", "status": "upcoming", "notes": "" },
+    { "week": 19, "phaseId": "phase-3", "startDate": "2027-05-03", "endDate": "2027-05-09", "theme": "Trường văn dạng Nghị luận & So sánh 2 quan điểm", "readingFocus": "2 trường văn bấm giờ (11 phút/bài) + 2 đoạn ngắn", "kanjiTarget": "18 chữ (Xã hội & Truyền thống)", "vocabTarget": "45 từ lập luận & phân tích", "grammarTarget": "Ôn ngữ pháp dễ nhầm trong đọc hiểu", "status": "upcoming", "notes": "" },
+    { "week": 20, "phaseId": "phase-3", "startDate": "2027-05-10", "endDate": "2027-05-16", "theme": "Ghép bộ combo Đọc hiểu chuẩn 70 phút (phần 1)", "readingFocus": "1 tổ hợp Đọc hiểu nửa đề + 2 bài tìm thông tin", "kanjiTarget": "Hoàn tất ~370 Kanji N3 cốt lõi", "vocabTarget": "40 từ đồng nghĩa hay ra đề", "grammarTarget": "Chữa chuyên sâu đục lỗ đoạn văn", "status": "upcoming", "notes": "" },
+    { "week": 21, "phaseId": "phase-3", "startDate": "2027-05-17", "endDate": "2027-05-23", "theme": "Tối ưu phân bổ thời gian: Ngữ pháp + Đọc hiểu (70 phút)", "readingFocus": "Full phần Đọc hiểu + Ngữ pháp bấm giờ thật", "kanjiTarget": "Quét Kanji yếu (SRS)", "vocabTarget": "Quét Từ vựng yếu (SRS)", "grammarTarget": "Quét Ngữ pháp yếu (SRS)", "status": "upcoming", "notes": "" },
+    { "week": 22, "phaseId": "phase-3", "startDate": "2027-05-24", "endDate": "2027-05-30", "theme": "Tổng kết Giai đoạn 3 & Chốt chiến thuật phòng thi", "readingFocus": "Full phần Đọc hiểu + Chữa 100% câu sai vào Sổ lỗi sai", "kanjiTarget": "Tổng rà soát Kanji N3", "vocabTarget": "Tổng rà soát Liên từ & Paraphrase", "grammarTarget": "Tổng rà soát Ngữ pháp N3", "status": "upcoming", "notes": "" },
+    { "week": 23, "phaseId": "phase-4", "startDate": "2027-05-31", "endDate": "2027-06-06", "theme": "Thực chiến Đề thi thử số 1", "readingFocus": "Full Mock Test #1 + Phân tích lỗi Đọc hiểu chi tiết", "kanjiTarget": "Vá lỗi Kanji từ Đề #1", "vocabTarget": "Vá lỗi Từ vựng từ Đề #1", "grammarTarget": "Vá lỗi Ngữ pháp từ Đề #1", "status": "upcoming", "notes": "" },
+    { "week": 24, "phaseId": "phase-4", "startDate": "2027-06-07", "endDate": "2027-06-13", "theme": "Thực chiến Đề thi thử số 2", "readingFocus": "Full Mock Test #2 + Luyện lại dạng bài mất điểm nhiều nhất", "kanjiTarget": "Vá lỗi Kanji từ Đề #2", "vocabTarget": "Vá lỗi Từ vựng từ Đề #2", "grammarTarget": "Vá lỗi Ngữ pháp từ Đề #2", "status": "upcoming", "notes": "" },
+    { "week": 25, "phaseId": "phase-4", "startDate": "2027-06-14", "endDate": "2027-06-20", "theme": "Thực chiến Đề thi thử số 3", "readingFocus": "Full Mock Test #3 (mục tiêu Đọc hiểu >= 38/60)", "kanjiTarget": "SRS tốc độ cao 30 chữ yếu", "vocabTarget": "SRS tốc độ cao 50 từ yếu", "grammarTarget": "Ôn nhóm ngữ pháp hay sai", "status": "upcoming", "notes": "" },
+    { "week": 26, "phaseId": "phase-4", "startDate": "2027-06-21", "endDate": "2027-06-27", "theme": "Thực chiến Đề thi thử số 4 & Quét sạch Sổ lỗi sai", "readingFocus": "Full Mock Test #4 (mục tiêu tổng >= 125/180)", "kanjiTarget": "Quét sạch Sổ lỗi sai Kanji", "vocabTarget": "Quét sạch Sổ lỗi sai Từ vựng", "grammarTarget": "Quét sạch Sổ lỗi sai Ngữ pháp", "status": "upcoming", "notes": "" },
+    { "week": 27, "phaseId": "phase-4", "startDate": "2027-06-28", "endDate": "2027-07-04", "theme": "Tuần về đích: Giữ phong độ & Thi JLPT N3 (04/07/2027)", "readingFocus": "Ôn nhẹ Sổ lỗi sai, đọc 1 đoạn ngắn/ngày giữ cảm giác, nghỉ ngơi trước ngày thi", "kanjiTarget": "Xem lướt 20 chữ hay nhầm nhất", "vocabTarget": "Xem lướt bảng Liên từ", "grammarTarget": "Không học mới — giữ đầu óc tỉnh táo", "status": "upcoming", "notes": "Ngày thi dự kiến: Chủ nhật 04/07/2027. Tự tin 120+/180!" }
+  ]
+}

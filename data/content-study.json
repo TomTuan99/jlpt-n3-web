@@ -1,0 +1,533 @@
+{
+  "kanji": [
+    {
+      "id": "kj-01",
+      "char": "連",
+      "hanViet": "LIÊN",
+      "meaningVi": "liên kết, dẫn theo",
+      "onyomi": "レン",
+      "kunyomi": "つらなる・つれる",
+      "compounds": [
+        { "word": "連絡", "reading": "れんらく", "meaning": "liên lạc" },
+        { "word": "関連", "reading": "かんれん", "meaning": "liên quan" },
+        { "word": "連休", "reading": "れんきゅう", "meaning": "kỳ nghỉ lễ liên tiếp" }
+      ],
+      "readingTip": "Bộ xước (⻌) + Xe (車) -> đoàn xe nối đuôi nhau = LIÊN.",
+      "week": 1
+    },
+    {
+      "id": "kj-02",
+      "char": "絡",
+      "hanViet": "LẠC",
+      "meaningVi": "quấn quanh, nối kết",
+      "onyomi": "ラク",
+      "kunyomi": "からむ",
+      "compounds": [
+        { "word": "連絡", "reading": "れんらく", "meaning": "liên lạc" },
+        { "word": "連絡先", "reading": "れんらくさき", "meaning": "thông tin liên hệ" }
+      ],
+      "readingTip": "Sợi tơ (糸) nối các bên (各) -> LẠC trong 連絡 (liên lạc).",
+      "week": 1
+    },
+    {
+      "id": "kj-03",
+      "char": "予",
+      "hanViet": "DỰ",
+      "meaningVi": "trước, dự đoán, đặt trước",
+      "onyomi": "ヨ",
+      "kunyomi": "あらかじめ",
+      "compounds": [
+        { "word": "予定", "reading": "よてい", "meaning": "dự định, lịch trình" },
+        { "word": "予約", "reading": "よやく", "meaning": "đặt chỗ trước" },
+        { "word": "予報", "reading": "よほう", "meaning": "dự báo" }
+      ],
+      "readingTip": "Gặp chữ 予 đứng đầu từ ghép gần như luôn mang nghĩa 'trước / dự...'",
+      "week": 1
+    },
+    {
+      "id": "kj-04",
+      "char": "定",
+      "hanViet": "ĐỊNH",
+      "meaningVi": "quyết định, cố định",
+      "onyomi": "テイ・ジョウ",
+      "kunyomi": "さだめる",
+      "compounds": [
+        { "word": "予定", "reading": "よてい", "meaning": "dự định" },
+        { "word": "決定", "reading": "けってい", "meaning": "quyết định" },
+        { "word": "一定", "reading": "いってい", "meaning": "nhất định, ổn định" }
+      ],
+      "readingTip": "Mái nhà (宀) bên trên chữ chính/đúng -> ổn ĐỊNH trong nhà.",
+      "week": 1
+    },
+    {
+      "id": "kj-05",
+      "char": "変",
+      "hanViet": "BIẾN",
+      "meaningVi": "thay đổi, kỳ lạ",
+      "onyomi": "ヘン",
+      "kunyomi": "かわる・かえる",
+      "compounds": [
+        { "word": "変更", "reading": "へんこう", "meaning": "thay đổi (lịch, kế hoạch)" },
+        { "word": "大変", "reading": "たいへん", "meaning": "vất vả, rất" },
+        { "word": "変化", "reading": "へんか", "meaning": "biến đổi, thay đổi" }
+      ],
+      "readingTip": "Trong bài đọc Email/Thông báo, 変更 (thay đổi) xuất hiện cực dày!",
+      "week": 1
+    },
+    {
+      "id": "kj-06",
+      "char": "更",
+      "hanViet": "CANH",
+      "meaningVi": "đổi mới, càng thêm",
+      "onyomi": "コウ",
+      "kunyomi": "さら（に）・ふける",
+      "compounds": [
+        { "word": "変更", "reading": "へんこう", "meaning": "thay đổi" },
+        { "word": "更新", "reading": "こうしん", "meaning": "gia hạn, cập nhật mới" },
+        { "word": "更に", "reading": "さらに", "meaning": "hơn nữa" }
+      ],
+      "readingTip": "Nhớ ngay 2 cụm vàng: 変更 (đổi) và 更に (hơn nữa).",
+      "week": 1
+    },
+    {
+      "id": "kj-07",
+      "char": "確",
+      "hanViet": "XÁC",
+      "meaningVi": "chắc chắn, xác thực",
+      "onyomi": "カク",
+      "kunyomi": "たしか・たしかめる",
+      "compounds": [
+        { "word": "確認", "reading": "かくにん", "meaning": "xác nhận, kiểm tra" },
+        { "word": "確かに", "reading": "たしかに", "meaning": "quả thực là" },
+        { "word": "正確", "reading": "せいかく", "meaning": "chính xác" }
+      ],
+      "readingTip": "Bộ Đá (石) vững chắc -> XÁC thực. '確かに〜' hay dẫn trước 'しかし'.",
+      "week": 1
+    },
+    {
+      "id": "kj-08",
+      "char": "認",
+      "hanViet": "NHẬN",
+      "meaningVi": "công nhận, nhận ra",
+      "onyomi": "ニン",
+      "kunyomi": "みとめる",
+      "compounds": [
+        { "word": "確認", "reading": "かくにん", "meaning": "xác nhận" },
+        { "word": "認める", "reading": "みとめる", "meaning": "thừa nhận, công nhận" }
+      ],
+      "readingTip": "Lời nói (言) + Nhẫn (忍) -> thừa NHẬN. Cặp 確認 xuất hiện ở mọi bài đọc thông báo.",
+      "week": 1
+    },
+    {
+      "id": "kj-09",
+      "char": "増",
+      "hanViet": "TĂNG",
+      "meaningVi": "tăng lên, thêm vào",
+      "onyomi": "ゾウ",
+      "kunyomi": "ふえる・ふやす",
+      "compounds": [
+        { "word": "増える", "reading": "ふえる", "meaning": "tăng lên (tự động từ)" },
+        { "word": "増加", "reading": "ぞうか", "meaning": "sự gia tăng" }
+      ],
+      "readingTip": "Bộ Thổ (土) đắp thêm đất -> TĂNG. Hay gặp ngay câu mở đầu bài đọc xã hội!",
+      "week": 1
+    },
+    {
+      "id": "kj-10",
+      "char": "減",
+      "hanViet": "GIẢM",
+      "meaningVi": "giảm bớt",
+      "onyomi": "ゲン",
+      "kunyomi": "へる・へらす",
+      "compounds": [
+        { "word": "減る", "reading": "へる", "meaning": "giảm xuống" },
+        { "word": "減少", "reading": "げんしょう", "meaning": "sự suy giảm" }
+      ],
+      "readingTip": "Cặp trái nghĩa với 増える (ふえる) là 減る (へる) — bẫy hay tráo đổi trong đáp án!",
+      "week": 1
+    },
+    {
+      "id": "kj-11",
+      "char": "続",
+      "hanViet": "TỤC",
+      "meaningVi": "tiếp tục, nối tiếp",
+      "onyomi": "ゾク",
+      "kunyomi": "つづく・つづける",
+      "compounds": [
+        { "word": "続ける", "reading": "つづける", "meaning": "tiếp tục làm" },
+        { "word": "手続き", "reading": "てつづき", "meaning": "thủ tục" }
+      ],
+      "readingTip": "Sợi tơ (糸) nối dài khi bán (売) -> liên TỤC. Thủ tục = 手続き.",
+      "week": 1
+    },
+    {
+      "id": "kj-12",
+      "char": "参",
+      "hanViet": "THAM",
+      "meaningVi": "tham dự, tham khảo",
+      "onyomi": "サン",
+      "kunyomi": "まいる",
+      "compounds": [
+        { "word": "参加", "reading": "さんか", "meaning": "tham gia" },
+        { "word": "参考", "reading": "さんこう", "meaning": "tham khảo" }
+      ],
+      "readingTip": "Rất hay xuất hiện trong thông báo sự kiện: 参加する (tham gia), 参加費 (phí tham gia).",
+      "week": 1
+    },
+    {
+      "id": "kj-13",
+      "char": "情",
+      "hanViet": "TÌNH",
+      "meaningVi": "tình cảm, tình hình, thông tin",
+      "onyomi": "ジョウ",
+      "kunyomi": "なさけ",
+      "compounds": [
+        { "word": "情報", "reading": "じょうほう", "meaning": "thông tin" },
+        { "word": "事情", "reading": "じじょう", "meaning": "hoàn cảnh, lý do riêng" }
+      ],
+      "readingTip": "Bộ Tâm (忄) + Thanh (青) -> TÌNH. 情報 (tình báo = thông tin) là từ N3 top 10!",
+      "week": 1
+    },
+    {
+      "id": "kj-14",
+      "char": "報",
+      "hanViet": "BÁO",
+      "meaningVi": "thông báo, báo cáo",
+      "onyomi": "ホウ",
+      "kunyomi": "むくいる",
+      "compounds": [
+        { "word": "情報", "reading": "じょうほう", "meaning": "thông tin" },
+        { "word": "報告", "reading": "ほうこく", "meaning": "báo cáo" },
+        { "word": "天気予報", "reading": "てんきよほう", "meaning": "dự báo thời tiết" }
+      ],
+      "readingTip": "Nhớ bộ 3 siêu hay ra đề: 情報 (thông tin), 報告 (báo cáo), 予報 (dự báo).",
+      "week": 1
+    },
+    {
+      "id": "kj-15",
+      "char": "必",
+      "hanViet": "TẤT",
+      "meaningVi": "nhất định, cần thiết",
+      "onyomi": "ヒツ",
+      "kunyomi": "かならず",
+      "compounds": [
+        { "word": "必要", "reading": "ひつよう", "meaning": "cần thiết" },
+        { "word": "必ず", "reading": "かならず", "meaning": "nhất định, chắc chắn" }
+      ],
+      "readingTip": "Cảnh giác cao độ với 必ず (nhất định) trong đáp án trắc nghiệm — thường là dấu hiệu bẫy cực đoan!",
+      "week": 1
+    }
+  ],
+  "vocab": [
+    {
+      "id": "vc-01",
+      "word": "しかし",
+      "reading": "しかし",
+      "meaningVi": "tuy nhiên, nhưng mà (đánh dấu ý đối lập quan trọng)",
+      "pos": "Liên từ",
+      "tag": "connector",
+      "exampleJp": "スマホは便利だ。しかし、長い文を読む力が弱くなりやすい。",
+      "exampleVi": "Smartphone tiện lợi. Tuy nhiên, năng lực đọc văn dài dễ bị yếu đi.",
+      "week": 1
+    },
+    {
+      "id": "vc-02",
+      "word": "ところが",
+      "reading": "ところが",
+      "meaningVi": "thế nhưng mà (kết quả bất ngờ, trái ngược dự đoán)",
+      "pos": "Liên từ",
+      "tag": "connector",
+      "exampleJp": "簡単なテストだと思っていた。ところが、すごく難しかった。",
+      "exampleVi": "Tôi tưởng là bài kiểm tra dễ. Thế nhưng mà lại cực kỳ khó.",
+      "week": 1
+    },
+    {
+      "id": "vc-03",
+      "word": "つまり",
+      "reading": "つまり",
+      "meaningVi": "nói tóm lại, tức là (chốt lại ý chính bằng cách nói ngắn hơn)",
+      "pos": "Liên từ",
+      "tag": "connector",
+      "exampleJp": "つまり、毎日少しずつ続けることが一番大切だ。",
+      "exampleVi": "Nói tóm lại, tiếp tục mỗi ngày một ít là quan trọng nhất.",
+      "week": 1
+    },
+    {
+      "id": "vc-04",
+      "word": "そのため",
+      "reading": "そのため",
+      "meaning": "chính vì thế, do đó (dẫn ra kết quả khách quan)",
+      "pos": "Liên từ",
+      "tag": "connector",
+      "exampleJp": "雨が強く降った。そのため、試合は中止になった。",
+      "exampleVi": "Mưa rơi rất to. Do đó, trận đấu đã bị hủy.",
+      "week": 1
+    },
+    {
+      "id": "vc-05",
+      "word": "そこで",
+      "reading": "そこで",
+      "meaning": "vì vậy, do đó tôi bèn... (dẫn ra hành động giải quyết vấn đề)",
+      "pos": "Liên từ",
+      "tag": "connector",
+      "exampleJp": "部屋が汚くなった。そこで、毎晩５分片付けることにした。",
+      "exampleVi": "Phòng bị bẩn đi. Vì vậy, tôi bèn quyết định mỗi tối dọn 5 phút.",
+      "week": 1
+    },
+    {
+      "id": "vc-06",
+      "word": "さらに",
+      "reading": "さらに",
+      "meaning": "hơn nữa, thêm vào đó (bổ sung luận điểm cùng chiều)",
+      "pos": "Liên từ",
+      "tag": "connector",
+      "exampleJp": "この店は安くておいしい。さらに、駅から近くて便利だ。",
+      "exampleVi": "Quán này vừa rẻ vừa ngon. Hơn nữa lại gần ga nên rất tiện.",
+      "week": 1
+    },
+    {
+      "id": "vc-07",
+      "word": "というのは",
+      "reading": "というのは",
+      "meaning": "nói như vậy là bởi vì... (mở đầu câu giải thích lý do)",
+      "pos": "Liên từ",
+      "tag": "connector",
+      "exampleJp": "今日は早く帰りたい。というのは、明日大切な試験があるからだ。",
+      "exampleVi": "Hôm nay tôi muốn về sớm. Bởi vì ngày mai có kỳ thi quan trọng.",
+      "week": 1
+    },
+    {
+      "id": "vc-08",
+      "word": "なお",
+      "reading": "なお",
+      "meaning": "ngoài ra, lưu ý thêm (cực hay gặp trong Email/Thông báo)",
+      "pos": "Liên từ",
+      "tag": "connector",
+      "exampleJp": "なお、会議の場所は３階のままです。",
+      "exampleVi": "Ngoài ra, địa điểm cuộc họp vẫn giữ nguyên ở tầng 3.",
+      "week": 1
+    },
+    {
+      "id": "vc-09",
+      "word": "変更",
+      "reading": "へんこう",
+      "meaningVi": "thay đổi (lịch trình, kế hoạch, điều kiện)",
+      "pos": "Danh từ / する",
+      "tag": "reading-core",
+      "exampleJp": "会議の時間が木曜日に変更になりました。",
+      "exampleVi": "Giờ họp đã được thay đổi sang Thứ Năm.",
+      "week": 1
+    },
+    {
+      "id": "vc-10",
+      "word": "確認",
+      "reading": "かくにん",
+      "meaningVi": "xác nhận, kiểm tra lại cho chắc",
+      "pos": "Danh từ / する",
+      "tag": "reading-core",
+      "exampleJp": "前日までに資料を確認してください。",
+      "exampleVi": "Hãy kiểm tra tài liệu trước ngày hôm trước.",
+      "week": 1
+    },
+    {
+      "id": "vc-11",
+      "word": "事前",
+      "reading": "じぜん",
+      "meaningVi": "trước (khi sự kiện/việc gì đó diễn ra)",
+      "pos": "Danh từ",
+      "tag": "reading-core",
+      "exampleJp": "質問があれば事前に連絡してください。",
+      "exampleVi": "Nếu có câu hỏi hãy liên lạc trước.",
+      "week": 1
+    },
+    {
+      "id": "vc-12",
+      "word": "習慣",
+      "reading": "しゅうかん",
+      "meaningVi": "thói quen, tập quán",
+      "pos": "Danh từ",
+      "tag": "reading-core",
+      "exampleJp": "毎日１５分読む習慣をつけたい。",
+      "exampleVi": "Tôi muốn tạo thói quen đọc 15 phút mỗi ngày.",
+      "week": 1
+    },
+    {
+      "id": "vc-13",
+      "word": "工夫",
+      "reading": "くふう",
+      "meaningVi": "sự cải tiến, cách làm khéo léo, sáng kiến",
+      "pos": "Danh từ / する",
+      "tag": "reading-core",
+      "exampleJp": "少しの工夫で勉強時間が作れるようになった。",
+      "exampleVi": "Nhờ một chút khéo léo sắp xếp mà tôi đã có thời gian học.",
+      "week": 1
+    },
+    {
+      "id": "vc-14",
+      "word": "影響",
+      "reading": "えいきょう",
+      "meaningVi": "ảnh hưởng, tác động",
+      "pos": "Danh từ / する",
+      "tag": "reading-core",
+      "exampleJp": "睡眠不足は仕事に悪い影響を与える。",
+      "exampleVi": "Thiếu ngủ gây ảnh hưởng xấu tới công việc.",
+      "week": 1
+    },
+    {
+      "id": "vc-15",
+      "word": "解決",
+      "reading": "かいけつ",
+      "meaningVi": "giải quyết (vấn đề)",
+      "pos": "Danh từ / する",
+      "tag": "reading-core",
+      "exampleJp": "話し合って問題を解決した。",
+      "exampleVi": "Chúng tôi đã bàn bạc và giải quyết vấn đề.",
+      "week": 1
+    },
+    {
+      "id": "vc-16",
+      "word": "両立",
+      "reading": "りょうりつ",
+      "meaningVi": "cân bằng, làm tốt cả hai việc song song",
+      "pos": "Danh từ / する",
+      "tag": "reading-core",
+      "exampleJp": "仕事と日本語の勉強を両立させている。",
+      "exampleVi": "Tôi đang cân bằng giữa công việc và việc học tiếng Nhật.",
+      "week": 1
+    }
+  ],
+  "grammar": [
+    {
+      "id": "gr-01",
+      "pattern": "～ことになっている",
+      "meaningVi": "được quy định là / theo lịch trình đã định là",
+      "formation": "Vる / Vない + ことになっている",
+      "readingRole": "Báo hiệu quy định chung hoặc lịch trình cố định trong thông báo công ty/trường học.",
+      "nuanceVi": "Khác với ～ことにしている (thói quen tự mình đặt ra), ～ことになっている là quy tắc hoặc lịch đã được tổ chức/tập thể ấn định.",
+      "examples": [
+        {
+          "jp": "この会議室を使うときは、事前に予約することになっている。",
+          "vi": "Theo quy định, khi dùng phòng họp này phải đặt trước."
+        },
+        {
+          "jp": "来週の水曜日に会議を開くことになっている。",
+          "vi": "Theo lịch đã định, cuộc họp sẽ diễn ra vào Thứ Tư tuần sau."
+        }
+      ],
+      "week": 1
+    },
+    {
+      "id": "gr-02",
+      "pattern": "～わけではない",
+      "meaningVi": "không hẳn là / không phải là lúc nào cũng...",
+      "formation": "Thể thường (Aな + な / N + の・である) + わけではない",
+      "readingRole": "Phủ định một phần — cực kỳ hay bị ra câu hỏi bẫy trong JLPT N3!",
+      "nuanceVi": "Khi thấy 'Aわけではないが、B', tác giả KHÔNG bác bỏ hoàn toàn A mà muốn nhấn mạnh vế B đứng phía sau.",
+      "examples": [
+        {
+          "jp": "スマホが悪いわけではないが、紙の本も大切だ。",
+          "vi": "Không phải smartphone là xấu, nhưng sách giấy cũng quan trọng."
+        },
+        {
+          "jp": "高いからといって、必ずおいしいわけではない。",
+          "vi": "Không phải cứ đắt là nhất định sẽ ngon."
+        }
+      ],
+      "week": 1
+    },
+    {
+      "id": "gr-03",
+      "pattern": "～にとって",
+      "meaningVi": "đối với (ai đó / lập trường nào đó)",
+      "formation": "N + にとって（は・も・の）",
+      "readingRole": "Xác định góc nhìn đánh giá — giúp tránh bẫy nhầm chủ thể trong bài đọc.",
+      "nuanceVi": "Phía sau luôn là câu đánh giá chủ quan (quan trọng, khó, tiện lợi...) đứng từ góc độ của danh từ N.",
+      "examples": [
+        {
+          "jp": "私にとって、読解が一番難しい分野だ。",
+          "vi": "Đối với tôi, đọc hiểu là mảng khó nhất."
+        }
+      ],
+      "week": 1
+    },
+    {
+      "id": "gr-04",
+      "pattern": "～おかげで / ～せいで",
+      "meaningVi": "nhờ có (kết quả tốt) / tại vì (kết quả xấu)",
+      "formation": "Thể thường (Aな+な / N+の) + おかげで・せいで",
+      "readingRole": "Chỉ ngay thái độ tích cực hay tiêu cực của tác giả đối với nguyên nhân được nêu.",
+      "nuanceVi": "Nhìn thấy おかげで biết ngay vế sau là tin vui/thành quả; nhìn thấy せいで biết ngay tác giả đang phàn nàn.",
+      "examples": [
+        {
+          "jp": "毎晩５分片付けたおかげで、勉強時間が作れた。",
+          "vi": "Nhờ mỗi tối dọn 5 phút nên tôi đã tạo được thời gian học."
+        },
+        {
+          "jp": "漢字を知らないせいで、読むのに時間がかかる。",
+          "vi": "Tại không biết Kanji nên đọc rất tốn thời gian."
+        }
+      ],
+      "week": 1
+    },
+    {
+      "id": "gr-05",
+      "pattern": "～ために / ～ため（原因）",
+      "meaningVi": "để (mục đích) / bởi vì (nguyên nhân trang trọng)",
+      "formation": "Vる・Nの + ために (mục đích) | Thể thường + ため（に）(nguyên nhân)",
+      "readingRole": "Xuất hiện hầu như trong MỌI email/thông báo N3 để giải thích lý do thay đổi.",
+      "nuanceVi": "Nếu phía trước là sự việc đã xảy ra (Vた) hoặc trạng thái không chủ ý -> dịch là 'BỞI VÌ' (văn viết trang trọng hơn ので).",
+      "examples": [
+        {
+          "jp": "部長が急に出張することになったため、会議は変更になった。",
+          "vi": "Bởi vì Trưởng phòng đột xuất đi công tác nên cuộc họp đã đổi lịch."
+        }
+      ],
+      "week": 1
+    },
+    {
+      "id": "gr-06",
+      "pattern": "～うちに",
+      "meaningVi": "trong lúc (tranh thủ trước khi trạng thái thay đổi)",
+      "formation": "Vる・Vている・Vない・Aい・Aな+な・Nの + うちに",
+      "readingRole": "Nêu khung thời gian quan trọng hoặc sự thay đổi tự nhiên diễn ra trong một khoảng thời gian.",
+      "nuanceVi": "Hay gặp dạng '最初のうちは' (trong thời gian đầu thì...) mở đường cho sự thay đổi ở đoạn sau.",
+      "examples": [
+        {
+          "jp": "最初のうちは大変だったが、だんだん慣れてきた。",
+          "vi": "Thời gian đầu thì vất vả, nhưng dần dần đã quen."
+        }
+      ],
+      "week": 1
+    },
+    {
+      "id": "gr-07",
+      "pattern": "～べきだ",
+      "meaningVi": "nên làm / cần phải làm (quan điểm, lời khuyên mạnh)",
+      "formation": "Vる + べきだ（する → すべきだ）",
+      "readingRole": "Cờ hiệu đỏ báo câu CHỐT Ý CHÍNH của tác giả trong bài nghị luận!",
+      "nuanceVi": "Gặp ～べきだ ở cuối đoạn văn gần như chắc chắn là đáp án cho câu hỏi '筆者が言いたいこと'.",
+      "examples": [
+        {
+          "jp": "紙の本を読む習慣も大切にすべきだ。",
+          "vi": "Cũng nên coi trọng thói quen đọc sách giấy."
+        }
+      ],
+      "week": 1
+    },
+    {
+      "id": "gr-08",
+      "pattern": "～ばかり",
+      "meaningVi": "toàn là / chỉ toàn làm (sắc thái không hài lòng)",
+      "formation": "N + ばかり | Vて + ばかりいる",
+      "readingRole": "Thường chỉ ra thói quen lệch lạc hoặc nguyên nhân dẫn tới vấn đề trong bài đọc.",
+      "nuanceVi": "Ví dụ: 短い文ばかり読んでいると (nếu cứ chỉ toàn đọc câu ngắn...) -> mang hàm ý phê phán nhẹ.",
+      "examples": [
+        {
+          "jp": "短い文ばかり読んでいると、集中力が弱くなる。",
+          "vi": "Nếu cứ chỉ toàn đọc câu ngắn thì sức tập trung sẽ yếu đi."
+        }
+      ],
+      "week": 1
+    }
+  ]
+}

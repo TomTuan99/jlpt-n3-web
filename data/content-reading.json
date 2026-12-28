@@ -1,0 +1,663 @@
+{
+  "passages": [
+    {
+      "id": "rd-w1-01",
+      "title": "長い文の骨組みをつかむ（修飾節と主語・述語）",
+      "titleVi": "Tách xương sống câu dài N3 (Mệnh đề bổ nghĩa & Khung S–V)",
+      "level": "sentence",
+      "week": 1,
+      "estimatedMinutes": 12,
+      "topic": "Kỹ thuật đọc câu dài",
+      "readingStrategy": "Đừng dịch từng từ từ trái sang phải! Hãy tìm trợ từ は / が đứng ngoài mệnh đề bổ nghĩa để chốt CHỦ NGỮ (xanh dương), nhìn xuống cuối câu chốt VỊ NGỮ (đỏ), rồi mới đọc phần bổ nghĩa (vàng) nằm trước danh từ.",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "sentences": [
+            {
+              "tokens": [
+                { "t": "昨日", "r": "きのう" },
+                { "t": "会社", "r": "かいしゃ" },
+                { "t": "の" },
+                { "t": "先輩", "r": "せんぱい" },
+                { "t": "に" },
+                { "t": "勧", "r": "すす" },
+                { "t": "められて" },
+                { "t": "駅", "r": "えき" },
+                { "t": "の" },
+                { "t": "本屋", "r": "ほんや" },
+                { "t": "で" },
+                { "t": "買", "r": "か" },
+                { "t": "った" },
+                { "t": "本", "r": "ほん" },
+                { "t": "は、" },
+                { "t": "思", "r": "おも" },
+                { "t": "っていたよりずっと" },
+                { "t": "分", "r": "わ" },
+                { "t": "かりやすかった。" }
+              ],
+              "vi": "Cuốn sách [mà hôm qua tôi được tiền bối công ty giới thiệu và đã mua ở hiệu sách nhà ga] dễ hiểu hơn nhiều so với tôi tưởng.",
+              "breakdown": [
+                { "text": "昨日会社の先輩に勧められて駅の本屋で買った", "role": "modifier", "note": "Cả cụm dài này chỉ bổ nghĩa cho 1 danh từ phía sau: 本" },
+                { "text": "本は、", "role": "subject", "note": "Chủ ngữ chính của cả câu (Cuốn sách thì...)" },
+                { "text": "思っていたよりずっと", "role": "other", "note": "So sánh mức độ (hơn nhiều so với đã nghĩ)" },
+                { "text": "分かりやすかった。", "role": "predicate", "note": "Vị ngữ chính (đã rất dễ hiểu)" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "しかし、" },
+                { "t": "仕事", "r": "しごと" },
+                { "t": "が" },
+                { "t": "忙", "r": "いそが" },
+                { "t": "しくて" },
+                { "t": "毎日", "r": "まいにち" },
+                { "t": "読", "r": "よ" },
+                { "t": "む" },
+                { "t": "時間", "r": "じかん" },
+                { "t": "が" },
+                { "t": "少", "r": "すく" },
+                { "t": "ないので、" },
+                { "t": "まだ" },
+                { "t": "半分", "r": "はんぶん" },
+                { "t": "しか" },
+                { "t": "読", "r": "よ" },
+                { "t": "めていない。" }
+              ],
+              "vi": "Tuy nhiên, vì công việc bận rộn nên thời gian đọc mỗi ngày ít, do đó tôi vẫn chỉ mới đọc được một nửa.",
+              "breakdown": [
+                { "text": "しかし、", "role": "connector", "note": "Liên từ chuyển ý đối lập (Tuy nhiên)" },
+                { "text": "仕事が忙しくて毎日読む時間が少ないので、", "role": "other", "note": "Mệnh đề nguyên nhân (vì bận nên thời gian đọc ít)" },
+                { "text": "まだ半分しか", "role": "object", "note": "しか + phủ định = chỉ mới được một nửa" },
+                { "text": "読めていない。", "role": "predicate", "note": "Vị ngữ chính (vẫn chưa đọc được quá nửa)" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "そのため、" },
+                { "t": "来週", "r": "らいしゅう" },
+                { "t": "から" },
+                { "t": "通勤", "r": "つうきん" },
+                { "t": "の" },
+                { "t": "電車", "r": "でんしゃ" },
+                { "t": "の" },
+                { "t": "中", "r": "なか" },
+                { "t": "で" },
+                { "t": "１５分", "r": "じゅうごふん" },
+                { "t": "ずつ" },
+                { "t": "読", "r": "よ" },
+                { "t": "み" },
+                { "t": "続", "r": "つづ" },
+                { "t": "けることにした。" }
+              ],
+              "vi": "Chính vì vậy, từ tuần sau tôi đã quyết định sẽ tiếp tục đọc mỗi lần 15 phút trên tàu điện đi làm.",
+              "breakdown": [
+                { "text": "そのため、", "role": "connector", "note": "Liên từ kết quả (Chính vì thế)" },
+                { "text": "来週から通勤の電車の中で１５分ずつ", "role": "other", "note": "Thời gian, địa điểm & định lượng (mỗi lần 15 phút trên tàu đi làm)" },
+                { "text": "読み続けることにした。", "role": "predicate", "note": "Vị ngữ chính: Vことにした = đã quyết định làm V" }
+              ]
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        { "word": "先輩", "reading": "せんぱい", "meaning": "tiền bối, người đi trước", "pos": "Danh từ" },
+        { "word": "勧める", "reading": "すすめる", "meaning": "giới thiệu, khuyên dùng", "pos": "Động từ" },
+        { "word": "通勤", "reading": "つうきん", "meaning": "đi làm hàng ngày", "pos": "Danh từ" },
+        { "word": "続ける", "reading": "つづける", "meaning": "tiếp tục", "pos": "Động từ" },
+        { "word": "しかし", "reading": "しかし", "meaning": "tuy nhiên (chuyển ý)", "pos": "Liên từ" },
+        { "word": "そのため", "reading": "そのため", "meaning": "vì thế, do đó", "pos": "Liên từ" }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "questionJp": "この本について、正しいものはどれですか。",
+          "questionVi": "Điều nào đúng về cuốn sách này?",
+          "options": [
+            { "jp": "先輩からもらったが、内容が難しかった。", "vi": "Được tiền bối tặng nhưng nội dung khó." },
+            { "jp": "自分で買った本で、思っていたより分かりやすかった。", "vi": "Là sách tự mua và dễ hiểu hơn đã nghĩ." },
+            { "jp": "毎日少しずつ読んで、もう全部読み終わった。", "vi": "Đọc mỗi ngày một ít và đã đọc xong hết rồi." },
+            { "jp": "駅の本屋で見たが、忙しくて買えなかった。", "vi": "Đã xem ở hiệu sách nhà ga nhưng bận nên chưa mua được." }
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Cấu trúc bổ nghĩa '先輩に勧められて駅の本屋で買った本' = sách được tiền bối giới thiệu rồi (tác giả) mua ở hiệu sách nhà ga (không phải được tặng -> loại 1). Vị ngữ là '思っていたよりずっと分かりやすかった' -> chọn đáp án 2.",
+          "trapNote": "Bẫy kinh điển N3: '勧められて' (được khuyên/giới thiệu) bị đánh tráo thành 'もらった' (được tặng) ở đáp án 1."
+        },
+        {
+          "id": "q2",
+          "questionJp": "筆者はこれからどうしようと思っていますか。",
+          "questionVi": "Từ giờ trở đi tác giả định làm gì?",
+          "options": [
+            { "jp": "仕事を早く終わらせて、家で本を読む。", "vi": "Làm xong việc sớm để đọc sách ở nhà." },
+            { "jp": "先輩に別の分かりやすい本を勧めてもらう。", "vi": "Nhờ tiền bối giới thiệu cuốn sách dễ hiểu khác." },
+            { "jp": "通勤の電車の中で、毎日１５分ずつ読み続ける。", "vi": "Tiếp tục đọc mỗi ngày 15 phút trên tàu đi làm." },
+            { "jp": "半分読んだので、残りは来週の休みに読む。", "vi": "Đã đọc một nửa nên phần còn lại sẽ đọc vào ngày nghỉ tuần sau." }
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Câu cuối sau liên từ kết quả 'そのため': '来週から通勤の電車の中で１５分ずつ読み続けることにした' khớp hoàn toàn với đáp án 3.",
+          "trapNote": "Liên từ 'そのため' luôn báo hiệu hành động/kết luận giải quyết vấn đề ở câu cuối."
+        }
+      ]
+    },
+    {
+      "id": "rd-w1-02",
+      "title": "社内メール：会議の日時変更のお知らせ",
+      "titleVi": "Đoạn ngắn (短文) — Email công ty thông báo đổi lịch họp",
+      "level": "short",
+      "week": 1,
+      "estimatedMinutes": 10,
+      "topic": "Email & Thông báo công sở",
+      "readingStrategy": "Với bài Email/Thông báo JLPT N3, hãy quét ngay 3 điểm: (1) Ai gửi cho ai, (2) Thay đổi cụ thể là gì (ngày/giờ/phòng), và (3) Người nhận PHẢI LÀM GÌ tiếp theo (thường nằm ở 2 câu cuối!).",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "sentences": [
+            {
+              "tokens": [
+                { "t": "営業部", "r": "えいぎょうぶ" },
+                { "t": "の" },
+                { "t": "皆", "r": "みな" },
+                { "t": "さんへ" }
+              ],
+              "vi": "Gửi toàn thể mọi người phòng Kinh doanh,",
+              "breakdown": [
+                { "text": "営業部の皆さんへ", "role": "other", "note": "Người nhận email" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "来週", "r": "らいしゅう" },
+                { "t": "の" },
+                { "t": "水曜日", "r": "すいようび" },
+                { "t": "１０" },
+                { "t": "時", "r": "じ" },
+                { "t": "から" },
+                { "t": "予定", "r": "よてい" },
+                { "t": "していた" },
+                { "t": "会議", "r": "かいぎ" },
+                { "t": "ですが、" },
+                { "t": "部長", "r": "ぶちょう" },
+                { "t": "が" },
+                { "t": "急", "r": "きゅう" },
+                { "t": "に" },
+                { "t": "出張", "r": "しゅっちょう" },
+                { "t": "することになったため、" },
+                { "t": "木曜日", "r": "もくようび" },
+                { "t": "の" },
+                { "t": "午後", "r": "ごご" },
+                { "t": "２" },
+                { "t": "時", "r": "じ" },
+                { "t": "に" },
+                { "t": "変更", "r": "へんこう" },
+                { "t": "になりました。" }
+              ],
+              "vi": "Về cuộc họp dự định từ 10 giờ thứ Tư tuần sau, vì Trưởng phòng đột xuất phải đi công tác nên đã được đổi sang 2 giờ chiều thứ Năm.",
+              "breakdown": [
+                { "text": "来週の水曜日１０時から予定していた", "role": "modifier", "note": "Bổ nghĩa cho 会議 (cuộc họp dự định lúc 10h T4)" },
+                { "text": "会議ですが、", "role": "subject", "note": "Chủ đề chính của thông báo" },
+                { "text": "部長が急に出張することになったため、", "role": "other", "note": "Lý do thay đổi (Trưởng phòng đột xuất đi công tác)" },
+                { "text": "木曜日の午後２時に変更になりました。", "role": "predicate", "note": "Kết quả: Đổi sang 2h chiều Thứ Năm" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "なお、" },
+                { "t": "場所", "r": "ばしょ" },
+                { "t": "は" },
+                { "t": "前", "r": "まえ" },
+                { "t": "と" },
+                { "t": "同", "r": "おな" },
+                { "t": "じ３" },
+                { "t": "階", "r": "かい" },
+                { "t": "の" },
+                { "t": "会議室", "r": "かいぎしつ" },
+                { "t": "です。" }
+              ],
+              "vi": "Ngoài ra, địa điểm vẫn là phòng họp tầng 3 như trước.",
+              "breakdown": [
+                { "text": "なお、", "role": "connector", "note": "Liên từ bổ sung thông tin (Ngoài ra / Thêm nữa)" },
+                { "text": "場所は", "role": "subject", "note": "Chủ ngữ: Địa điểm" },
+                { "text": "前と同じ３階の会議室です。", "role": "predicate", "note": "Vị ngữ: vẫn giống trước (phòng họp tầng 3)" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "sentences": [
+            {
+              "tokens": [
+                { "t": "資料", "r": "しりょう" },
+                { "t": "は" },
+                { "t": "会議", "r": "かいぎ" },
+                { "t": "の" },
+                { "t": "前日", "r": "ぜんじつ" },
+                { "t": "までに" },
+                { "t": "確認", "r": "かくにん" },
+                { "t": "して、" },
+                { "t": "質問", "r": "しつもん" },
+                { "t": "があれば" },
+                { "t": "事前", "r": "じぜん" },
+                { "t": "に" },
+                { "t": "私", "r": "わたし" },
+                { "t": "まで" },
+                { "t": "連絡", "r": "れんらく" },
+                { "t": "してください。" }
+              ],
+              "vi": "Hãy kiểm tra tài liệu trước ngày diễn ra cuộc họp 1 hôm, và nếu có câu hỏi thì hãy liên lạc trước với tôi.",
+              "breakdown": [
+                { "text": "資料は", "role": "object", "note": "Đối tượng: Tài liệu" },
+                { "text": "会議の前日までに確認して、", "role": "predicate", "note": "Hành động 1: Xác nhận trước hôm họp 1 ngày (tức muộn nhất Thứ Tư)" },
+                { "text": "質問があれば", "role": "other", "note": "Điều kiện: Nếu có câu hỏi" },
+                { "text": "事前に私まで連絡してください。", "role": "predicate", "note": "Hành động 2: Liên hệ trước cho người gửi" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "もし" },
+                { "t": "木曜日", "r": "もくようび" },
+                { "t": "に" },
+                { "t": "参加", "r": "さんか" },
+                { "t": "できない" },
+                { "t": "人", "r": "ひと" },
+                { "t": "は、" },
+                { "t": "明日", "r": "あした" },
+                { "t": "の" },
+                { "t": "夕方", "r": "ゆうがた" },
+                { "t": "までに" },
+                { "t": "返信", "r": "へんしん" },
+                { "t": "をお" },
+                { "t": "願", "r": "ねが" },
+                { "t": "いします。" }
+              ],
+              "vi": "Nếu ai không thể tham gia vào thứ Năm thì vui lòng trả lời email trước chiều tối mai.",
+              "breakdown": [
+                { "text": "もし木曜日に参加できない", "role": "modifier", "note": "Bổ nghĩa cho 人 (người không thể tham gia thứ Năm)" },
+                { "text": "人は、", "role": "subject", "note": "Chủ ngữ: Người (không tham gia được)" },
+                { "text": "明日の夕方までに返信をお願いします。", "role": "predicate", "note": "Hành động bắt buộc với người vắng mặt" }
+              ]
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        { "word": "予定", "reading": "よてい", "meaning": "dự định, lịch trình", "pos": "Danh từ" },
+        { "word": "変更", "reading": "へんこう", "meaning": "thay đổi", "pos": "Danh từ" },
+        { "word": "出張", "reading": "しゅっちょう", "meaning": "đi công tác", "pos": "Danh từ" },
+        { "word": "なお", "reading": "なお", "meaning": "ngoài ra, thêm nữa", "pos": "Liên từ" },
+        { "word": "前日", "reading": "ぜんじつ", "meaning": "ngày hôm trước", "pos": "Danh từ" },
+        { "word": "確認", "reading": "かくにん", "meaning": "xác nhận, kiểm tra", "pos": "Danh từ" },
+        { "word": "事前", "reading": "じぜん", "meaning": "trước (khi sự việc diễn ra)", "pos": "Danh từ" },
+        { "word": "参加", "reading": "さんか", "meaning": "tham gia", "pos": "Danh từ" },
+        { "word": "返信", "reading": "へんしん", "meaning": "trả lời thư/email", "pos": "Danh từ" }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "questionJp": "会議はどうなりましたか。",
+          "questionVi": "Cuộc họp đã thay đổi như thế nào?",
+          "options": [
+            { "jp": "時間も場所も変更になった。", "vi": "Cả thời gian và địa điểm đều bị thay đổi." },
+            { "jp": "水曜日の午前から木曜日の午後に変わり、場所は同じだ。", "vi": "Đổi từ sáng Thứ Tư sang chiều Thứ Năm, địa điểm giữ nguyên." },
+            { "jp": "部長が出張なので、来週の会議は中止になった。", "vi": "Vì Trưởng phòng đi công tác nên cuộc họp tuần sau bị hủy." },
+            { "jp": "木曜日の午前１０時に３階の会議室で行われる。", "vi": "Được tổ chức lúc 10 giờ sáng Thứ Năm tại phòng họp tầng 3." }
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Từ '水曜日１０時' đổi thành '木曜日の午後２時', còn '場所は前と同じ３階の会議室です' -> chọn đáp án 2.",
+          "trapNote": "Đề N3 rất hay đánh tráo 午前 (sáng) ↔ 午後 (chiều) hoặc 変更 (thay đổi) ↔ 中止 (hủy bỏ)."
+        },
+        {
+          "id": "q2",
+          "questionJp": "木曜日の会議に参加できる人は、何をしなければなりませんか。",
+          "questionVi": "Người có thể tham gia cuộc họp Thứ Năm phải làm gì?",
+          "options": [
+            { "jp": "明日の夕方までに必ず返信する。", "vi": "Nhất định phải trả lời email trước chiều tối mai." },
+            { "jp": "会議の当日に資料を確認する。", "vi": "Kiểm tra tài liệu vào đúng ngày họp." },
+            { "jp": "会議の前日までに資料を確認しておく。", "vi": "Kiểm tra trước tài liệu chậm nhất là hôm trước ngày họp." },
+            { "jp": "質問がなくても事前に連絡する。", "vi": "Dù không có câu hỏi cũng phải liên lạc trước." }
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Người tham gia được KHÔNG cần trả lời trước tối mai (chỉ '参加できない人' mới phải trả lời -> loại 1). Tài liệu phải xem trước hôm họp 1 ngày ('前日までに確認して', không phải 当日 -> loại 2, chọn 3). Chỉ liên lạc khi CÓ câu hỏi ('質問があれば' -> loại 4).",
+          "trapNote": "Chú ý điều kiện giới hạn đối tượng: '参加できない人は...' (chỉ người KHÔNG tham gia được mới phải返信)."
+        }
+      ]
+    },
+    {
+      "id": "rd-w1-03",
+      "title": "スマホと読書：『しかし』と『つまり』で筆者の意見をつかむ",
+      "titleVi": "Đoạn ngắn (短文) — Điện thoại & Đọc sách (Bắt ý tác giả qua liên từ)",
+      "level": "short",
+      "week": 1,
+      "estimatedMinutes": 10,
+      "topic": "Ý kiến tác giả & Liên từ",
+      "readingStrategy": "Trong bài nghị luận ngắn N3, 80% ý chính của tác giả nằm NGAY SAU liên từ đối lập (しかし・ところが) hoặc liên từ tổng kết (つまり・このように). Hãy đánh dấu 2 liên từ này trước tiên!",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "sentences": [
+            {
+              "tokens": [
+                { "t": "最近", "r": "さいきん" },
+                { "t": "、スマートフォンでニュースや" },
+                { "t": "記事", "r": "きじ" },
+                { "t": "を" },
+                { "t": "読", "r": "よ" },
+                { "t": "む" },
+                { "t": "人", "r": "ひと" },
+                { "t": "が" },
+                { "t": "増", "r": "ふ" },
+                { "t": "えている。" }
+              ],
+              "vi": "Gần đây, số người đọc tin tức và bài báo trên điện thoại thông minh đang tăng lên.",
+              "breakdown": [
+                { "text": "最近、", "role": "other", "note": "Bối cảnh mở bài (Gần đây)" },
+                { "text": "スマートフォンでニュースや記事を読む", "role": "modifier", "note": "Bổ nghĩa cho 人" },
+                { "text": "人が", "role": "subject", "note": "Chủ ngữ: Người (đọc tin bằng smartphone)" },
+                { "text": "増えている。", "role": "predicate", "note": "Vị ngữ: đang tăng lên" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "いつでも" },
+                { "t": "短", "r": "みじか" },
+                { "t": "い" },
+                { "t": "時間", "r": "じかん" },
+                { "t": "で" },
+                { "t": "情報", "r": "じょうほう" },
+                { "t": "を" },
+                { "t": "知", "r": "し" },
+                { "t": "ることができて、" },
+                { "t": "確", "r": "たし" },
+                { "t": "かに" },
+                { "t": "便利", "r": "べんり" },
+                { "t": "である。" }
+              ],
+              "vi": "Có thể biết thông tin trong thời gian ngắn bất cứ lúc nào, quả thực rất tiện lợi.",
+              "breakdown": [
+                { "text": "いつでも短い時間で情報を知ることができて、", "role": "other", "note": "Ưu điểm dẫn nhập" },
+                { "text": "確かに便利である。", "role": "predicate", "note": "Dấu hiệu '確かに〜' (Quả thực là...) thường mở đường cho 'しかし' phía sau!" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "しかし、" },
+                { "t": "短い", "r": "みじか" },
+                { "t": "文", "r": "ぶん" },
+                { "t": "ばかり" },
+                { "t": "読", "r": "よ" },
+                { "t": "んでいると、" },
+                { "t": "長", "r": "なが" },
+                { "t": "い" },
+                { "t": "文章", "r": "ぶんしょう" },
+                { "t": "を" },
+                { "t": "集中", "r": "しゅうちゅう" },
+                { "t": "して" },
+                { "t": "読", "r": "よ" },
+                { "t": "む" },
+                { "t": "力", "r": "ちから" },
+                { "t": "が" },
+                { "t": "弱", "r": "よわ" },
+                { "t": "くなりやすい。" }
+              ],
+              "vi": "Tuy nhiên, nếu cứ chỉ đọc toàn câu ngắn, khả năng tập trung đọc văn bản dài rất dễ bị yếu đi.",
+              "breakdown": [
+                { "text": "しかし、", "role": "connector", "note": "Bước ngoặt quan trọng (Tuy nhiên)" },
+                { "text": "短い文ばかり読んでいると、", "role": "other", "note": "Giả định: nếu cứ toàn đọc văn ngắn" },
+                { "text": "長い文章を集中して読む", "role": "modifier", "note": "Bổ nghĩa cho 力" },
+                { "text": "力が", "role": "subject", "note": "Chủ ngữ: năng lực (tập trung đọc bài dài)" },
+                { "text": "弱くなりやすい。", "role": "predicate", "note": "Vị ngữ: rất dễ trở nên yếu đi" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "つまり、" },
+                { "t": "スマホが" },
+                { "t": "悪", "r": "わる" },
+                { "t": "いわけではないが、" },
+                { "t": "紙", "r": "かみ" },
+                { "t": "の" },
+                { "t": "本", "r": "ほん" },
+                { "t": "をゆっくり" },
+                { "t": "読", "r": "よ" },
+                { "t": "む" },
+                { "t": "習慣", "r": "しゅうかん" },
+                { "t": "も" },
+                { "t": "大切", "r": "たいせつ" },
+                { "t": "にすべきだ。" }
+              ],
+              "vi": "Nói tóm lại, không phải smartphone là xấu, nhưng cũng nên trân trọng thói quen đọc sách giấy một cách chậm rãi.",
+              "breakdown": [
+                { "text": "つまり、", "role": "connector", "note": "Liên từ chốt ý chính của tác giả (Nói tóm lại)" },
+                { "text": "スマホが悪いわけではないが、", "role": "other", "note": "Ngữ pháp N3: ～わけではない = không hẳn là / không phải là" },
+                { "text": "紙の本をゆっくり読む習慣も", "role": "object", "note": "Đối tượng cần giữ gìn" },
+                { "text": "大切にすべきだ。", "role": "predicate", "note": "Vị ngữ chốt quan điểm: ～べきだ (nên làm)" }
+              ]
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        { "word": "記事", "reading": "きじ", "meaning": "bài báo, bài viết", "pos": "Danh từ" },
+        { "word": "情報", "reading": "じょうほう", "meaning": "thông tin", "pos": "Danh từ" },
+        { "word": "確かに", "reading": "たしかに", "meaning": "quả thực là, đúng là", "pos": "Phó từ" },
+        { "word": "集中", "reading": "しゅうちゅう", "meaning": "tập trung", "pos": "Danh từ" },
+        { "word": "つまり", "reading": "つまり", "meaning": "nói tóm lại, tức là", "pos": "Liên từ" },
+        { "word": "習慣", "reading": "しゅうかん", "meaning": "thói quen", "pos": "Danh từ" }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "questionJp": "筆者が最も言いたいことは何ですか。",
+          "questionVi": "Điều tác giả muốn nói nhất là gì?",
+          "options": [
+            { "jp": "スマホでニュースを読むのは良くないのでやめるべきだ。", "vi": "Đọc tin bằng smartphone không tốt nên cần bỏ." },
+            { "jp": "スマホは便利だが、紙の本をじっくり読む習慣も大切にしたほうがいい。", "vi": "Smartphone tuy tiện nhưng cũng nên coi trọng thói quen đọc kỹ sách giấy." },
+            { "jp": "紙の本よりスマホのほうが短い時間で情報を知ることができて良い。", "vi": "Smartphone tốt hơn sách giấy vì biết thông tin trong thời gian ngắn." },
+            { "jp": "長い文章を読む力は、スマホの記事を毎日読めば強くなる。", "vi": "Năng lực đọc bài dài sẽ mạnh lên nếu đọc bài trên smartphone mỗi ngày." }
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Câu cuối sau 'つまり' nêu rõ: 'スマホが悪いわけではないが、紙の本をゆっくり読む習慣も大切にすべきだ' -> Đáp án 2 diễn đạt lại (paraphrase) chuẩn xác nhất.",
+          "trapNote": "Đáp án 1 là bẫy cực đoan ('やめるべきだ'), trái với 'スマホが悪いわけではない' (không phải smartphone xấu)."
+        }
+      ]
+    },
+    {
+      "id": "rd-w1-04",
+      "title": "一人暮らしで学んだ時間の工夫",
+      "titleVi": "Trung văn khởi động (中文) — Cách sắp xếp thời gian khi sống tự lập",
+      "level": "medium",
+      "week": 1,
+      "estimatedMinutes": 15,
+      "topic": "Đời sống & Quản lý thời gian",
+      "readingStrategy": "Với Trung văn 2 đoạn, đừng cố nhớ hết mọi chi tiết ngay! Hãy tóm gọn mỗi đoạn bằng 1 câu tiếng Việt trong đầu: Đoạn 1 = Vấn đề gặp phải, Đoạn 2 = Cách giải quyết & Bài học rút ra.",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "sentences": [
+            {
+              "tokens": [
+                { "t": "去年", "r": "きょねん" },
+                { "t": "から" },
+                { "t": "一人暮", "r": "ひとりぐ" },
+                { "t": "らしを" },
+                { "t": "始", "r": "はじ" },
+                { "t": "めたが、" },
+                { "t": "最初", "r": "さいしょ" },
+                { "t": "のうちは" },
+                { "t": "仕事", "r": "しごと" },
+                { "t": "と" },
+                { "t": "家事", "r": "かじ" },
+                { "t": "の" },
+                { "t": "両立", "r": "りょうりつ" },
+                { "t": "がとても" },
+                { "t": "大変", "r": "たいへん" },
+                { "t": "だった。" }
+              ],
+              "vi": "Từ năm ngoái tôi bắt đầu sống một mình, nhưng thời gian đầu việc cân bằng giữa công việc và việc nhà đã rất vất vả.",
+              "breakdown": [
+                { "text": "去年から一人暮らしを始めたが、", "role": "other", "note": "Bối cảnh: bắt đầu sống 1 mình từ năm ngoái" },
+                { "text": "最初のうちは仕事と家事の両立が", "role": "subject", "note": "Chủ ngữ: việc cân bằng công việc và việc nhà lúc đầu" },
+                { "text": "とても大変だった。", "role": "predicate", "note": "Vị ngữ: rất vất vả" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "特", "r": "とく" },
+                { "t": "に" },
+                { "t": "平日", "r": "へいじつ" },
+                { "t": "の" },
+                { "t": "夜", "r": "よる" },
+                { "t": "は" },
+                { "t": "疲", "r": "つか" },
+                { "t": "れていて、" },
+                { "t": "料理", "r": "りょうり" },
+                { "t": "や" },
+                { "t": "掃除", "r": "そうじ" },
+                { "t": "をする" },
+                { "t": "気", "r": "き" },
+                { "t": "になれず、" },
+                { "t": "部屋", "r": "へや" },
+                { "t": "がどんどん" },
+                { "t": "汚", "r": "きたな" },
+                { "t": "くなってしまった。" }
+              ],
+              "vi": "Đặc biệt là buổi tối ngày thường tôi mệt nên không có tâm trí nấu ăn hay dọn dẹp, khiến căn phòng ngày càng bừa bộn hơn.",
+              "breakdown": [
+                { "text": "特に平日の夜は疲れていて、", "role": "other", "note": "Nguyên nhân cụ thể vào tối ngày thường" },
+                { "text": "料理や掃除をする気になれず、", "role": "other", "note": "Vする気になれない = không có hứng/tâm trạng làm V" },
+                { "text": "部屋が", "role": "subject", "note": "Chủ ngữ vế sau: căn phòng" },
+                { "text": "どんどん汚くなってしまった。", "role": "predicate", "note": "Kết quả tiếc nuối: ngày càng bẩn đi" }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "sentences": [
+            {
+              "tokens": [
+                { "t": "そこで、" },
+                { "t": "私", "r": "わたし" },
+                { "t": "は" },
+                { "t": "週末", "r": "しゅうまつ" },
+                { "t": "の" },
+                { "t": "午前中", "r": "ごぜんちゅう" },
+                { "t": "にまとめて" },
+                { "t": "一週間分", "r": "いっしゅうかんぶん" },
+                { "t": "の" },
+                { "t": "買", "r": "か" },
+                { "t": "い" },
+                { "t": "物", "r": "もの" },
+                { "t": "と" },
+                { "t": "下準備", "r": "したじゅんび" },
+                { "t": "をすることにした。" }
+              ],
+              "vi": "Vì thế, tôi đã quyết định sẽ đi mua sắm và sơ chế gộp cho cả 1 tuần vào sáng cuối tuần.",
+              "breakdown": [
+                { "text": "そこで、", "role": "connector", "note": "Liên từ giải pháp (Do đó / Vì vậy tôi bèn...)" },
+                { "text": "私は", "role": "subject", "note": "Chủ ngữ: Tôi" },
+                { "text": "週末の午前中にまとめて一週間分の買い物と下準備を", "role": "object", "note": "Nội dung giải pháp: gộp mua sắm & sơ chế sáng cuối tuần" },
+                { "text": "することにした。", "role": "predicate", "note": "Vị ngữ: đã quyết định làm" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "さらに、" },
+                { "t": "毎日", "r": "まいにち" },
+                { "t": "寝", "r": "ね" },
+                { "t": "る" },
+                { "t": "前", "r": "まえ" },
+                { "t": "の" },
+                { "t": "５分", "r": "ごふん" },
+                { "t": "だけ" },
+                { "t": "片付", "r": "かたづ" },
+                { "t": "ける" },
+                { "t": "ルール" },
+                { "t": "を" },
+                { "t": "作", "r": "つく" },
+                { "t": "ったおかげで、" },
+                { "t": "平日", "r": "へいじつ" },
+                { "t": "の" },
+                { "t": "夜", "r": "よる" },
+                { "t": "にも" },
+                { "t": "自分", "r": "じぶん" },
+                { "t": "の" },
+                { "t": "勉強", "r": "べんきょう" },
+                { "t": "時間", "r": "じかん" },
+                { "t": "が" },
+                { "t": "作", "r": "つく" },
+                { "t": "れるようになった。" }
+              ],
+              "vi": "Hơn nữa, nhờ đặt ra quy tắc chỉ dọn dẹp 5 phút trước khi ngủ mỗi ngày, tôi đã có thể tạo ra thời gian học tập của riêng mình ngay cả vào tối ngày thường.",
+              "breakdown": [
+                { "text": "さらに、", "role": "connector", "note": "Liên từ bổ sung (Hơn nữa)" },
+                { "text": "毎日寝る前の５分だけ片付けるルールを作ったおかげで、", "role": "other", "note": "Nguyên nhân tích cực (～おかげで = nhờ vào)" },
+                { "text": "平日の夜にも自分の勉強時間が", "role": "subject", "note": "Chủ ngữ: thời gian tự học buổi tối ngày thường" },
+                { "text": "作れるようになった。", "role": "predicate", "note": "Kết quả thay đổi trạng thái (～ようになった = đã trở nên có thể)" }
+              ]
+            },
+            {
+              "tokens": [
+                { "t": "少し", "r": "すこ" },
+                { "t": "の" },
+                { "t": "工夫", "r": "くふう" },
+                { "t": "で" },
+                { "t": "生活", "r": "せいかつ" },
+                { "t": "が" },
+                { "t": "大", "r": "おお" },
+                { "t": "きく" },
+                { "t": "変", "r": "か" },
+                { "t": "わることを" },
+                { "t": "実感", "r": "じっかん" },
+                { "t": "している。" }
+              ],
+              "vi": "Tôi thực sự cảm nhận được rằng chỉ với một chút sáng kiến/cải tiến nhỏ, cuộc sống có thể thay đổi rất lớn.",
+              "breakdown": [
+                { "text": "少しの工夫で生活が大きく変わることを", "role": "object", "note": "Nội dung cảm nhận (việc cuộc sống thay đổi lớn nhờ chút cải tiến)" },
+                { "text": "実感している。", "role": "predicate", "note": "Vị ngữ chốt bài (đang cảm nhận rõ rệt)" }
+              ]
+            }
+          ]
+        }
+      ],
+      "glossary": [
+        { "word": "両立", "reading": "りょうりつ", "meaning": "cân bằng 2 việc cùng lúc", "pos": "Danh từ" },
+        { "word": "平日", "reading": "へいじつ", "meaning": "ngày thường (T2–T6)", "pos": "Danh từ" },
+        { "word": "そこで", "reading": "そこで", "meaning": "vì vậy (dẫn ra giải pháp)", "pos": "Liên từ" },
+        { "word": "下準備", "reading": "したじゅんび", "meaning": "sơ chế, chuẩn bị trước", "pos": "Danh từ" },
+        { "word": "さらに", "reading": "さらに", "meaning": "hơn nữa, thêm vào đó", "pos": "Liên từ" },
+        { "word": "片付ける", "reading": "かたづける", "meaning": "dọn dẹp gọn gàng", "pos": "Động từ" },
+        { "word": "工夫", "reading": "くふう", "meaning": "sáng kiến, cách làm khéo léo", "pos": "Danh từ" },
+        { "word": "実感", "reading": "じっかん", "meaning": "cảm nhận thực tế", "pos": "Danh từ" }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "questionJp": "一人暮らしを始めたばかりのころ、筆者が困っていたことは何ですか。",
+          "questionVi": "Lúc mới bắt đầu sống một mình, tác giả đã gặp khó khăn gì?",
+          "options": [
+            { "jp": "料理の作り方がまったく分からなかったこと。", "vi": "Hoàn toàn không biết cách nấu ăn." },
+            { "jp": "平日の夜は疲れて家事ができず、部屋が汚くなったこと。", "vi": "Tối ngày thường mệt không làm việc nhà được, phòng bị bẩn đi." },
+            { "jp": "週末にスーパーが混んでいて買い物ができなかったこと。", "vi": "Cuối tuần siêu thị đông không mua sắm được." },
+            { "jp": "仕事が忙しすぎて、寝る時間が５分しかなかったこと。", "vi": "Công việc quá bận chỉ có 5 phút để ngủ." }
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đoạn 1 nêu rõ: tối ngày thường mệt mỏi không có tâm trí nấu ăn/dọn dẹp khiến phòng càng lúc càng bẩn -> Đáp án 2.",
+          "trapNote": "Đáp án 4 cố tình ghép số '５分' (5 phút dọn dẹp trước khi ngủ) vào sai ngữ cảnh (ngủ 5 phút)."
+        },
+        {
+          "id": "q2",
+          "questionJp": "筆者が行った工夫として、本文の内容と合っているものはどれですか。",
+          "questionVi": "Cách cải tiến nào tác giả đã thực hiện khớp với nội dung bài đọc?",
+          "options": [
+            { "jp": "平日の夜に毎日買い物に行くようにした。", "vi": "Cố gắng đi mua sắm mỗi tối ngày thường." },
+            { "jp": "週末にまとめて買い物と下準備をし、毎晩５分だけ片付けるようにした。", "vi": "Mua sắm & sơ chế gộp cuối tuần, mỗi tối chỉ dọn dẹp 5 phút." },
+            { "jp": "家事を全部やめて、勉強だけに集中することにした。", "vi": "Bỏ hết việc nhà để chỉ tập trung học." },
+            { "jp": "週末の夜に１時間かけて部屋を掃除することにした。", "vi": "Quyết định dọn phòng 1 tiếng vào tối cuối tuần." }
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đoạn 2 có 2 giải pháp nối bằng 'そこで' và 'さらに': (1) 週末の午前中にまとめて買い物と下準備, (2) 毎日寝る前の５分だけ片付ける -> Đáp án 2 chính xác tuyệt đối."
+        }
+      ]
+    }
+  ]
+}

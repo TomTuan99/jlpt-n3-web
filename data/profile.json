@@ -1,0 +1,26 @@
+{
+  "learnerName": "Bạn",
+  "currentLevel": "N4",
+  "targetLevel": "N3",
+  "startDate": "2026-12-28",
+  "examDate": "2027-07-04",
+  "targetScore": "120+/180 (Đậu chắc)",
+  "weekdayMinutes": 75,
+  "weekendMinutes": 150,
+  "strengths": [
+    "Nghe hiểu tốt (duy trì phản xạ nhẹ 20–30 phút/tuần để giữ điểm 45+/60)"
+  ],
+  "weaknesses": [
+    "Đọc hiểu rất yếu (ưu tiên 50–60% tổng thời lượng ôn tập)"
+  ],
+  "readingBottlenecks": [
+    "Thiếu Kanji và từ vựng nên phải tra từ liên tục",
+    "Rối cấu trúc câu dài, khó xác định Chủ ngữ – Vị ngữ và liên kết đoạn"
+  ],
+  "googleSheet": {
+    "spreadsheetId": "1X3TeT9dqCSsB1iRKgNAfSe8qBn4HH8Kyv1Ps9E1o6x0",
+    "driveFolderId": "1WifeMdwvP2Zdi328ZfyF0d6BQxjtIrt6",
+    "url": "https://docs.google.com/spreadsheets/d/1X3TeT9dqCSsB1iRKgNAfSe8qBn4HH8Kyv1Ps9E1o6x0/edit",
+    "lastSyncedAt": "2026-12-28T07:50:00+07:00"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-28",
+  "weekNumber": 1,
+  "phaseTitle": "Giai đoạn 1: Nền tảng Kanji Đọc & Xương sống Câu dài",
+  "dayType": "weekday",
+  "totalTargetMinutes": 75,
+  "aiHeadline": "Ngày 1: Bẻ gãy nỗi sợ câu dài — Bắt khung Chủ ngữ & Vị ngữ",
+  "aiCoachNote": "Hôm nay là ngày đầu tiên của hành trình 27 tuần chinh phục N3 (mục tiêu 120+/180). Vì bạn đang vướng ở Kanji và hay rối khi gặp câu dài, ta sẽ KHÔNG cố đọc vội bài dài mà tập trung vào 3 đòn bẩy: (1) Nạp 8 Kanji & 8 từ/liên từ xuất hiện dày đặc trong đề đọc N3, (2) Luyện soi khung Chủ ngữ – Vị ngữ ở Phòng Đọc hiểu (thử tắt Furigana ở lần đọc đầu), và (3) Ghi ngay 1–2 chỗ bạn thấy khựng vào Sổ lỗi sai để ngày mai mình chỉnh bài sát hơn!",
+  "focusTags": [
+    "Tách khung S–V",
+    "Liên từ đọc hiểu",
+    "Kanji N3 cốt lõi",
+    "Đoạn ngắn (短文)"
+  ],
+  "tasks": [
+    {
+      "id": "t-20261228-1",
+      "title": "Nạp 8 Kanji đọc hiểu nền (Liên lạc, Dự định, Thay đổi, Xác nhận...)",
+      "category": "kanji",
+      "minutes": 15,
+      "description": "Mở mục Từ vựng & Kanji -> tab Kanji. Học mặt chữ qua từ ghép đôi (連絡・予定・変更・確認), đánh giá SRS thật lòng để hệ thống nhớ chữ nào cần lặp lại ngày mai.",
+      "targetTab": "study",
+      "targetId": "kanji",
+      "completed": false
+    },
+    {
+      "id": "t-20261228-2",
+      "title": "Học 6 Liên từ 'bẻ lái' đoạn văn & 3 mẫu ngữ pháp nối câu",
+      "category": "vocab",
+      "minutes": 15,
+      "description": "Học nhóm liên từ vàng (しかし・ところが・つまり・そのため・というのは・さらに) và 3 mẫu ngữ pháp (～ことになっている・～わけではない・～にとって). Đây là chìa khóa đọc nhanh đoạn văn mà không cần dịch từng chữ.",
+      "targetTab": "study",
+      "targetId": "vocab",
+      "completed": false
+    },
+    {
+      "id": "t-20261228-3",
+      "title": "Luyện Phòng Đọc hiểu #1: Phân tích câu dài & Mệnh đề bổ nghĩa",
+      "category": "reading",
+      "minutes": 20,
+      "description": "Vào Phòng Đọc hiểu, chọn bài 'Tách xương sống câu dài N3'. Đọc thử không bật Furigana trước, sau đó bật chế độ 'Soi cấu trúc câu (S–V–M–C)' để thấy rõ đâu là khung chính của câu.",
+      "targetTab": "reading",
+      "targetId": "rd-w1-01",
+      "completed": false
+    },
+    {
+      "id": "t-20261228-4",
+      "title": "Luyện Phòng Đọc hiểu #2: Đoạn ngắn (短文) — Email thông báo công ty",
+      "category": "reading",
+      "minutes": 20,
+      "description": "Làm bài đọc 'Email thay đổi lịch họp'. Bấm giờ, chọn đáp án rồi đối chiếu giải thích chi tiết & ghi chú bẫy. Bấm 'Lưu vào Sổ lỗi sai' nếu làm sai hoặc hiểu nhầm ý.",
+      "targetTab": "reading",
+      "targetId": "rd-w1-02",
+      "completed": false
+    },
+    {
+      "id": "t-20261228-5",
+      "title": "Ghi Sổ lỗi sai & Chốt nhật ký học hôm nay",
+      "category": "review",
+      "minutes": 5,
+      "description": "Ghi lại 1–2 từ Kanji khó nhớ hoặc chỗ bị rối câu vào Sổ lỗi sai, sau đó bấm 'Lưu nhật ký hôm nay' ở Dashboard để sáng mai AI đọc và lên bài tiếp theo.",
+      "targetTab": "mistakes",
+      "completed": false
+    }
+  ]
+}

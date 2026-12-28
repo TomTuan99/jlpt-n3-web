@@ -1,0 +1,4 @@
+node_modules/
+dist/
+scripts/sheet-sync-batch.json
+.DS_Store
