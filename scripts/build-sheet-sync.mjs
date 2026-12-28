@@ -43,7 +43,7 @@ const overviewRows = [
   ['Kho SRS (Kanji/Từ/NP)', `${masteredItems}/${totalStudyItems} mục chắc tay`, `${weakItems} mục đánh dấu yếu cần lặp lại`],
   ['Sổ lỗi sai đang mở', `${openMistakes} mục chưa vá`, 'AI đọc mỗi sáng để sinh bài ôn trúng lỗi'],
   ['Tổng thời gian đã ghi nhận', `${totalMinutesLogged} phút`, `${progress.studyLogs.length} ngày đã chốt nhật ký`],
-  ['Lần đồng bộ gần nhất', nowIso, 'Đồng bộ tự động từ mã nguồn z:\\SOURCE_PGM\\jlpt-n3-web\\data\\'],
+  ['Lần đồng bộ gần nhất', nowIso, 'Đồng bộ tự động từ mã nguồn C:\\Users\\VIT02\\Documents\\Personal Storage\\1_Projects\\OnDevProject\\jlpt-n3-web\\data\\'],
 ];
 
 const roadmapRows = [

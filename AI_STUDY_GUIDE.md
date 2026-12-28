@@ -3,8 +3,11 @@
 File này là bản đồ để AI (Antigravity) đọc tiến độ mỗi ngày, đồng bộ 2 chiều với Google Sheets, và sinh kế hoạch ôn tập + bài luyện Đọc hiểu mới trực tiếp vào mã nguồn.
 
 ## 1. Thông tin cốt lõi
-- **Workspace mã nguồn**: `z:\SOURCE_PGM\jlpt-n3-web`
+- **Workspace mã nguồn**: `C:\Users\VIT02\Documents\Personal Storage\1_Projects\OnDevProject\jlpt-n3-web`
 - **Google Drive Folder (`JLPT`)**: `1WifeMdwvP2Zdi328ZfyF0d6BQxjtIrt6` (`https://drive.google.com/drive/folders/1WifeMdwvP2Zdi328ZfyF0d6BQxjtIrt6`)
+- **Bản sao lưu mã nguồn trên Drive (`jlpt-n3-web-source.zip`)**:
+  - ID: `1C5TSag94gTTsmwmrh1JgNXDHfg5CmrTZ`
+  - Cập nhật bản mới đè tại chỗ (giữ nguyên link & lịch sử phiên bản): `gdrive mutate update 1C5TSag94gTTsmwmrh1JgNXDHfg5CmrTZ <path-to-zip>`
 - **Google Spreadsheet (`JLPT N3 Study Tracker (2026-2027)`)**:
   - ID: `1X3TeT9dqCSsB1iRKgNAfSe8qBn4HH8Kyv1Ps9E1o6x0`
   - URL: `https://docs.google.com/spreadsheets/d/1X3TeT9dqCSsB1iRKgNAfSe8qBn4HH8Kyv1Ps9E1o6x0/edit`
@@ -12,7 +15,7 @@ File này là bản đồ để AI (Antigravity) đọc tiến độ mỗi ngày
 - **Trình độ xuất phát**: N4 (Nghe mạnh — Đọc hiểu rất yếu do thiếu Kanji/Từ vựng và rối cấu trúc câu dài)
 - **Quỹ thời gian**: 60–90 phút/ngày thường, 120–180 phút/cuối tuần.
 
-## 2. Cấu trúc dữ liệu trong mã nguồn (`z:\SOURCE_PGM\jlpt-n3-web\data\`)
+## 2. Cấu trúc dữ liệu trong mã nguồn (`C:\Users\VIT02\Documents\Personal Storage\1_Projects\OnDevProject\jlpt-n3-web\data\`)
 Mọi thao tác trên web (`npm run dev`) được ghi trực tiếp vào các file JSON sau:
 - `data/profile.json`: Hồ sơ học viên, ngày thi, liên kết Google Sheet, `lastSyncedAt`.
 - `data/roadmap.json`: Lộ trình 4 giai đoạn / 27 tuần.

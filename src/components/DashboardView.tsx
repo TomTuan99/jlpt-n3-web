@@ -113,7 +113,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   };
 
   const handleCopyAiPrompt = () => {
-    const prompt = `Hãy đọc toàn bộ tiến độ hiện tại của tôi trong z:\\SOURCE_PGM\\jlpt-n3-web\\data\\ và Google Sheet JLPT N3 (${profile.googleSheet.spreadsheetId}) theo đúng hướng dẫn trong AI_STUDY_GUIDE.md. Sau đó:\n1. Nhận xét tiến độ & các mục yếu / Sổ lỗi sai của tôi.\n2. Cập nhật kế hoạch học ngày hôm nay (data/daily-plan.json) và thêm bài luyện Đọc hiểu / Kanji / Từ vựng / Ngữ pháp mới nếu cần.\n3. Đồng bộ lại toàn bộ lên Google Sheet và cập nhật lộ trình.`;
+    const prompt = `Hãy đọc toàn bộ tiến độ hiện tại của tôi trong C:\\Users\\VIT02\\Documents\\Personal Storage\\1_Projects\\OnDevProject\\jlpt-n3-web\\data\\ và Google Sheet JLPT N3 (${profile.googleSheet.spreadsheetId}) theo đúng hướng dẫn trong AI_STUDY_GUIDE.md. Sau đó:\n1. Nhận xét tiến độ & các mục yếu / Sổ lỗi sai của tôi.\n2. Cập nhật kế hoạch học ngày hôm nay (data/daily-plan.json) và thêm bài luyện Đọc hiểu / Kanji / Từ vựng / Ngữ pháp mới nếu cần.\n3. Đồng bộ lại toàn bộ lên Google Sheet và cập nhật lộ trình.`;
     navigator.clipboard.writeText(prompt);
     setCopiedPrompt(true);
     setTimeout(() => setCopiedPrompt(false), 2500);
